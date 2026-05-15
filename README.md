@@ -1,6 +1,6 @@
 # PIKSEL AI Assistant v3
 
-ESP32-S2 Mini tabanlı, ST7735 TFT ekran ve MAX4466 mikrofon ile çalışan çok fonksiyonlu bir masaüstü asistan.
+ESP32-S2 Mini tabanlı, ST7735 TFT ekran ve MAX4466 mikrofon ile çalışan çok fonksiyonlu bir özel asistan.
 
 ## Donanım
 
